@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Machine Status Report - Semantic Skeleton</title>
+</head>
+<body>
+
+    <header>
+        <h1>Industrial Core: System Health Dashboard</h1>
+        <p>Operational Overview for Facility Sector 7G</p>
+    </header>
+
+    <main>
+        <!-- The <article> represents a self-contained composition (the machine report) -->
+        <article>
+            <header>
+                <h2>Machine ID: XR-9000 (Hydraulic Press)</h2>
+                <p>Current Status: <strong>Operational</strong></p>
+            </header>
+
+            <!-- A <section> groups related content within the article -->
+            <section>
+                <h3>Vital Statistics</h3>
+                <ul>
+                    <li>Internal Temperature: 42°C</li>
+                    <li>Pressure Level: 2500 PSI</li>
+                    <li>Last Maintenance: <time datetime="2023-10-15">October 15, 2023</time></li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Active Logs</h3>
+                <!-- <details> and <summary> provide native disclosure widgets without JS -->
+                <details>
+                    <summary>View System Logs (Last 24 Hours)</summary>
+                    <p>08:00 - System Boot Sequence Initiated</p>
+                    <p>09:30 - Routine Pressure Calibration Complete</p>
+                    <p>14:15 - Minor Vibration Detected; Auto-Corrected</p>
+                </details>
+                
+                <details>
+                    <summary>Hardware Specifications</summary>
+                    <p>Model: Heavy-Duty Mark IV</p>
+                    <p>Firmware Version: 1.0.4-stable</p>
+                </details>
+            </section>
+
+            <footer>
+                <p>Report generated on: <time datetime="2023-11-01T14:30">November 1, 2023 at 2:30 PM</time></p>
+            </footer>
+        </article>
+    </main>
+
+</body>
+</html>
